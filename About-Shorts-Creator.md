@@ -1,4 +1,5 @@
 <h1 align="center">ShortsCreatorについて</h1>
+
 [ShortsCreator](https://shorts.mlserver.xyz/)はMonsterLifeServerの公式チャンネルとライブ配信用チャンネルの動画をYouTube Shortsに加工するウェブシステムです。
 
 動画編集経験のない人でも簡単に作成して，その作成したShortsはMonsterLifeServerの公式チャンネルにて**ほぼ毎日**投稿されています。
