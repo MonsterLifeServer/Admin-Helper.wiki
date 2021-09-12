@@ -1,9 +1,9 @@
 <h1 align="center">新非公式WIKIの管理について</h1>
 
-- 非公式WIKIはブログと同じエリア内に設置されており、下記URLにて閲覧可能です。
-
-[https://www.mlserver.xyz/blog/wiki/](https://www.mlserver.xyz/blog/wiki/)
+- 非公式WIKIはブログと同じエリア内に設置されており、下記URLにて閲覧可能です。<br />[https://www.mlserver.xyz/blog/wiki/](https://www.mlserver.xyz/blog/wiki/)
 - 非公式WIKIの管理にはメールアドレスが必要です。
+- 非公式WIKIのページ作成は**必要だと感じたら**どんどんページを作ってください。
+  - 質問で「〇〇がわからない。」という質問が多いなと感じたら作るなど...
 
 ## ログインについて
 - ログイン方法は二種類あります。
